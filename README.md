@@ -1,4 +1,4 @@
-<img width="1406" height="791" alt="Capture d’écran 2026-12-10 120156" src="https://github.com/user-attachments/assets/ee16087a-e099-48d7-8cbe-06c43ff93cad" />
+
 # Destructive attachment
 
 Phrase choc : Et si, derrière la tristesse, se cachaient les plus lourds des secrets ?
