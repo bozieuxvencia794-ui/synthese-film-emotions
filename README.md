@@ -1,3 +1,4 @@
+<img width="1406" height="791" alt="Capture d’écran 2026-12-10 120156" src="https://github.com/user-attachments/assets/ee16087a-e099-48d7-8cbe-06c43ff93cad" />
 # Destructive attachment
 
 Phrase choc : Et si, derrière la tristesse, se cachaient les plus lourds des secrets ?
@@ -51,13 +52,13 @@ Le concept répond aux attentes de mon public cible puisqu'il aborde la psycholo
 
 ## 3. La direction artistique (moodboard)
 
-Insérez l'image ici
+<img width="1406" height="791" alt="Capture d’écran 2026-12-10 120156" src="https://github.com/user-attachments/assets/81449356-317d-46a7-a8cc-afba74f1a906" />
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et le générique) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance cinématographique obscure
+    - Quel est le lien avec le projet? Les couleurs sont en lien direct avec le thème de mon film, qui évoque la tristesse puisque mon personnage incarne la Tristesse elle-même. La palette représente la froideur de l'univers du film ainsi que les émotions négatives et mélancoliques que ce personnage fait ressentir à la chanteuse.
+- Typographies (au moins 2 graisses, pour le titre et le générique) : police futura pour le générique et une police expressive et dramatique en rouge
+    - Quel est le lien avec le projet? 1. Histoire sanglante (Titre) J'ai choisi une typographie qui évoque le côté destructeur et violent de l'histoire. Elle représente la manière dont la tristesse détruit progressivement la chanteuse et accentue son mal-être. La chanteuse, qui se révèle secrètement être une tueuse en série, finit par tuer la Tristesse elle-même. Cette typographie vient renforcer l'aspect dramatique du récit et suggérer qu'un événement tragique s'est produit. Elle symbolise également la façon dont cet attachement à la tristesse a pu devenir destructeur. Pour le générique, j'ai voulu représenter la froideur de l'univers dans lequel évolue la chanteuse. J'ai donc opté pour une typographie simple et rigide, qui reflète le manque de chaleur et d'affection dans son environnement. Personne ne lui apporte réellement d'attention ni d'amour, ce qui contribue à créer un univers froid et distant. Cette typographie reflète également la personnalité glaciale de la chanteuse, qui est capable de tuer ses anciens partenaires sans laisser paraître ses émotions.
+- Ambiance sonore et musique : musique sinistre discrète et douce, Sombre
 
 ## 4. Le scénarimage
 
@@ -115,9 +116,9 @@ Insérez l'image ici
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 50$ | scènes qui montrent comment certains effets visuels ont été créés,  explications sur création des décors, de l'ambiance et de l'éclairage. |
+| 75 $|  Carnet de création présentant les inspirations artistiques, les symboles et les choix visuels du film. |
+| 100 $  | Invitation à une projection privée suivie d'une discussion avec l'équipe de réalisation. |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
