@@ -130,6 +130,6 @@ Le concept répond aux attentes de mon public cible puisqu'il aborde la psycholo
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par ..., [Source](lien), [Licence](lien)
+- « Black Swan, Perfect Blue, typographies », venant de pinterest, [Source](lhttps://pin.it/2IaG6isM0  https://pin.it/4V7ZP4Gp   https://pin.it/pkTjH6GW7  https://pin.it/4haMbFF9E), [Licence](lien)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
 - Contenu généré par IA : outil et version, requête utilisée : ...# synthese-film-emotions
