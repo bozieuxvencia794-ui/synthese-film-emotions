@@ -116,9 +116,9 @@ Le concept répond aux attentes de mon public cible puisqu'il aborde la psycholo
 
 | Palier | Récompense |
 |---|---|
-| 50$ | scènes qui montrent comment certains effets visuels ont été créés,  explications sur création des décors, de l'ambiance et de l'éclairage. |
-| 75 $|  Carnet de création présentant les inspirations artistiques, les symboles et les choix visuels du film. |
-| 100 $  | Invitation à une projection privée suivie d'une discussion avec l'équipe de réalisation. |
+| 1 | production indépendante avec des ressources limitées. |
+| 2 | meilleur équipement, décors, costumes et équipe technique. |
+| 3  | acteurs professionnels, effets visuels avancés, décors élaborés |
 
 - Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
 
