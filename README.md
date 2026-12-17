@@ -132,4 +132,5 @@ Le concept répond aux attentes de mon public cible puisqu'il aborde la psycholo
 
 - « Black Swan, Perfect Blue, typographies », venant de pinterest, [Source](lhttps://pin.it/2IaG6isM0  https://pin.it/4V7ZP4Gp   https://pin.it/pkTjH6GW7  https://pin.it/4haMbFF9E), [Licence](lien)
 - « Titre de la musique », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...# synthese-film-emotions
+- Contenu généré par IA : Canva – Générateur d'images par intelligence artificielle. Requette: Les requêtes demandaient de respecter une palette de couleurs froides, sombres et désaturées, comprenant notamment des tons bruns et noirs.
+Les personnages étaient décrits selon leur apparence physique et leur personnalité. # synthese-film-emotions
